@@ -1,0 +1,82 @@
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  background-color: #bbada0;
+  border-radius: 10px;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.board-row {
+  display: flex;
+  gap: 8px;
+}
+
+.tile {
+  width: 80px;
+  height: 80px;
+  background-color: #cdc1b4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 4px;
+  color: #776e65;
+  transition: all 0.2s ease-in-out;
+}
+
+.tile.value-2 {
+  background-color: #eee4da;
+}
+
+.tile.value-4 {
+  background-color: #ede0c8;
+}
+
+.tile.value-8 {
+  background-color: #f2b179;
+  color: white;
+}
+
+.tile.value-16 {
+  background-color: #f59563;
+  color: white;
+}
+
+.tile.value-32 {
+  background-color: #f67c5f;
+  color: white;
+}
+
+.tile.value-64 {
+  background-color: #f65e3b;
+  color: white;
+}
+
+.tile.value-128 {
+  background-color: #edcf72;
+  color: white;
+}
+
+.tile.value-256 {
+  background-color: #edcc61;
+  color: white;
+}
+
+.tile.value-512 {
+  background-color: #edc850;
+  color: white;
+}
+
+.tile.value-1024 {
+  background-color: #edc53f;
+  color: white;
+}
+
+.tile.value-2048 {
+  background-color: #edc22e;
+  color: white;
+}
